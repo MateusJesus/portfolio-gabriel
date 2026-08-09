@@ -1,0 +1,51 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "title": "Desenho de Ecobags",
+            "slug": "desenho-de-ecobags",
+            "category": "ecobags",
+            "images": [
+                "/images/projects/ecobags-01.jpg",
+                "/images/projects/ecobags-02.jpg"
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Estampa de Bolsa",
+            "slug": "estampa-de-bolsa",
+            "category": "ecobags",
+            "images": [
+                "/images/projects/bolsa-01.jpg"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Desenho Digital",
+            "slug": "desenho-digital",
+            "category": "digital",
+            "images": [
+                "/images/projects/digital-01.jpg",
+                "/images/projects/digital-02.jpg"
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Arte Personalizada",
+            "slug": "arte-personalizada",
+            "category": "personalizacao",
+            "images": [
+                "/images/projects/personalizacao-01.jpg"
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Ilustração",
+            "slug": "ilustracao",
+            "category": "artes",
+            "images": [ 
+                "/images/projects/ilustracao-01.jpg"
+            ]
+        }
+    ]
+}

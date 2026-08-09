@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+    /* Paleta principal */
+    --color-primary: #594F3E;
+    --color-secondary: #F2D6B3;
+    --color-accent: #A75F44;
+
+    /* Fundos */
+    --color-background: #594F3E;
+    --color-background-secondary: #BF9C7F;
+
+    /* Textos */
+    --color-title: #412e17;
+    --color-text: #F2D6B3;
+
+    /* Elementos complementares */
+    --color-light: #D9B69B;
+    --color-muted: #BF9C7F;
+}
+
+
+/* =========================
+   Scrollbar
+========================= */
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+
+/* Fundo da barra */
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+    border-radius: 10px;
+}
+
+
+/* Polegar da barra */
+::-webkit-scrollbar-thumb {
+    background: var(--color-secondary);
+    border-radius: 10px;
+}
+
+
+/* Hover */
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+}
+
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-secondary) var(--color-background);
+}

@@ -1,0 +1,24 @@
+{
+    "categories": [
+        {
+            "name": "Todos",
+            "slug": "todos"
+        },
+        {
+            "name": "Ecobags",
+            "slug": "ecobags"
+        },
+        {
+            "name": "Artes",
+            "slug": "artes"
+        },
+        {
+            "name": "Personalização",
+            "slug": "personalizacao"
+        },
+        {
+            "name": "Digital",
+            "slug": "digital"
+        }
+    ]
+}
